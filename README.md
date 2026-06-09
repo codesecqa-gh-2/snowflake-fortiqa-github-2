@@ -1,1 +1,1 @@
-# snowflake-fortiqa-github-2
+# codesecqa-github
